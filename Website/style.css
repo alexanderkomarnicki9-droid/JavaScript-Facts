@@ -1,7 +1,13 @@
+:root {
+  --accent-color: #2193b0;
+  --component-radius: 10px;
+  --component-spacing: 20px;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: linear-gradient(135deg, #6dd5ed, #2193b0);
+  background: linear-gradient(135deg, #6dd5ed, var(--accent-color));
   height: 100vh;
   display: flex;
   justify-content: center;
@@ -24,11 +30,11 @@ body {
 
 /* Button */
 button {
-  margin-top: 20px;
+  margin-top: var(--component-spacing);
   padding: 10px 20px;
   border: none;
-  border-radius: 10px;
-  background: #2193b0;
+  border-radius: var(--component-radius);
+  background: var(--accent-color);
   color: white;
   cursor: pointer;
   transition: 0.3s;
@@ -49,8 +55,8 @@ button:hover {
 
 .popup.show {
   opacity: 1;
-  margin-top: 20px;
+  margin-top: var(--component-spacing);
   padding: 15px;
   background: #f1f1f1;
-  border-radius: 10px;
+  border-radius: var(--component-radius);
 }
