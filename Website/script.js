@@ -50,3 +50,7 @@ function showFact() {
     }
   }, 25); // speed (lower = faster)
 }
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { showFact };
+}
