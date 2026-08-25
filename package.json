@@ -1,0 +1,20 @@
+{
+  "name": "javascript-facts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small website that shows random JavaScript fun facts.",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "collectCoverageFrom": [
+      "Website/**/*.js"
+    ]
+  },
+  "devDependencies": {
+    "jest": "29.7.0",
+    "jest-environment-jsdom": "29.7.0"
+  }
+}
